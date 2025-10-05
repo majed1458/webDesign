@@ -1,0 +1,105 @@
+body{
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    margin: 3rem;
+}
+
+
+.header{
+    height: 95vh;
+    background:linear-gradient(90deg,rgba(12, 0, 232, 0.54) 0%, rgba(9, 9, 121, 0.5) 52%, rgba(0, 212, 255, 0.57) 100%), url("../../images/nature.png");
+    background-size: cover;
+    background-position: center;
+    clip-path: polygon(0 0, 100% 0, 100% 91%, 0 100%);
+    /* animation: infinite Imagetransition 20s ease-in-out; */
+    position: relative;
+}
+
+.header_logo-box{
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+}
+
+.header_text-box{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  transform: translateX(-50%) translateY(-50%);
+    text-align: center;
+    color: white;
+}
+
+.heading-primary{
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 4rem;
+}
+.heading-primary-main{
+    display: block;
+    font-size: 3.5rem;
+    font-weight: 1000;
+    letter-spacing: 1.75rem;
+    animation: moveToRight 0.8s ease-out;
+}
+
+.heading-primary-sub{
+    text-align: justify;
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.6rem;
+    animation: moveToLeft 0.8s ease-out;
+}
+
+.heading-primary-main:hover{
+    transform: skewY(2deg) skewX(15deg) scale(1.1);
+    color: red;
+    text-shadow:0.2rem 0.4rem 0.5rem rgba(255, 255, 255, 0.733);
+}
+
+@keyframes Imagetransition {
+    0%{
+        background-image: url("../../images/nature.png");
+    }
+    33%{
+        background-image: url("../../images/image1.png");
+    }
+    67%{
+        background-image: url("../../images/image2.png");
+    }
+    100%{
+        background-image: url("../../images/nature.png");
+    }
+}
+
+@keyframes moveToLeft {
+    0%{
+        transform: translateX(100%);
+        opacity: 0;
+    }
+80%{
+        transform: translateX(-10%);
+        opacity: 0.8;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+    
+}
+@keyframes moveToRight {
+    0%{
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    80%{
+        transform: translateX(10%);
+        opacity: 0.8;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
